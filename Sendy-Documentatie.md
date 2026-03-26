@@ -1,0 +1,1 @@
+Hier houden we de belangrijkste bevindingen van de Sendy tests bij
